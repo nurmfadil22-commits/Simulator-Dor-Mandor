@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simulator Tata Batas Bogor</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: linear-gradient(135deg, #007bff, #00d2ff); height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .box { background: rgba(255, 255, 255, 0.95); padding: 30px; border-radius: 20px; width: 320px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); text-align: center; }
+        button { background: #333; color: white; padding: 12px; border: none; width: 100%; margin-top: 15px; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #ff5722; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2 style="color: #333;">Tata Batas 2026</h2>
+        <p id="status">Status: Standby. Siap kerja, Kisanak!</p>
+        <button onclick="document.getElementById('status').innerText='Input Koordinat Aktif!'">Input Titik Koordinat</button>
+        <button onclick="alert('Loading Peta Batas Bogor...')">Lihat Peta Batas</button>
+    </div>
+</body>
+</html>
